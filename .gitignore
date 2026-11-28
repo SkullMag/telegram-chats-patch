@@ -1,0 +1,6 @@
+*.app/
+*.icns
+*.o
+.telegram-sidebar-*/
+__pycache__/
+.DS_Store
