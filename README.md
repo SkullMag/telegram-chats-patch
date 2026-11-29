@@ -9,7 +9,7 @@ Drag **All Chats** to any position in the sidebar of Telegram for macOS. The app
 
 ## Tested builds
 
-The patch on `main` was tested on **Telegram for macOS 13.3.0, build 283602** for Apple Silicon, with and without a custom icon. A separate port for **13.2.0, build 283467** passed native drag, persistence, and icon tests on `verify/telegram-13.2.0-283467`.
+The patch on `main` was tested on **Telegram for macOS 13.3.0, build 283602** for Apple Silicon, with and without a custom icon.
 
 ## Build a copy
 
